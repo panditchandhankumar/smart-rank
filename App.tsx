@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   JobDescription, 
   CandidateData, 
@@ -528,6 +529,7 @@ const App: React.FC = () => {
       <footer className="mt-32 text-center pb-20 opacity-50">
         <p className="font-black text-[10px] uppercase tracking-[0.4em] text-slate-400">SmartRank Intelligence System &bull; Enterprise Edition v2.1</p>
       </footer>
+      <Analytics />
     </div>
   );
 };
